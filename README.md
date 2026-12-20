@@ -9,7 +9,7 @@ Other languages: [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.
 | Product | What it does | Guides |
 |---|---|---|
 | Chuyi | Browser extension for desktop that shows a translation under each message in supported web chats and lets you preview a translated reply before you send it yourself | [Overview](chuyi/README.md) · [Web chat translation guide](chuyi/web-chat-translation-guide.md) · [Cross-border chat workflow](chuyi/cross-border-chat-workflow.md) |
-| Inkline Translate | Browser extension that adds a translated line above the original captions of supported videos, and translates web pages with the original text kept in place | [Overview](moyi/README.md) · [Bilingual subtitles guide](moyi/bilingual-subtitles-guide.md) · [Side-by-side page translation guide](moyi/webpage-side-by-side-guide.md) |
+| Inkline Translate | Browser extension that adds a translated line above the original captions of supported videos, and translates web pages with the original text kept in place | [Overview](moyi/README.md) · [Bilingual subtitles guide](moyi/bilingual-subtitles-guide.md) · [Side-by-side page translation guide](moyi/webpage-side-by-side-guide.md) · [Userscript vs desktop extension guide](moyi/userscript-mobile-bilingual-guide.md) ([简体中文](moyi/userscript-mobile-bilingual-guide.zh-CN.md)) |
 | TelaCap | Chrome and Edge extension that shows each meeting caption together with its translation in meetings joined in a browser, and can save and export the transcript | [Overview](telacap/README.md) · [Live meeting captions guide](telacap/live-meeting-captions-guide.md) · [Meeting notes and export guide](telacap/meeting-notes-export-guide.md) |
 
 ## Comparing approaches
@@ -30,4 +30,4 @@ All links in this repository are plain canonical URLs without tracking parameter
 
 See [DISCLAIMER.md](DISCLAIMER.md). Third-party names are mentioned only to describe compatible platforms or applicable scenarios. The products described here are independent and are not affiliated with, endorsed by, or official products of those brands.
 
-Last checked: 2026-12-19
+Last checked: 2026-12-20

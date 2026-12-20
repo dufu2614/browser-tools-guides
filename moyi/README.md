@@ -4,6 +4,7 @@ Inkline Translate is a browser extension for desktop computers that adds a trans
 
 - [Bilingual subtitles guide](bilingual-subtitles-guide.md)
 - [Side-by-side page translation guide](webpage-side-by-side-guide.md)
+- [Userscript vs desktop extension: bilingual page translation on phones and desktop](userscript-mobile-bilingual-guide.md) ([简体中文](userscript-mobile-bilingual-guide.zh-CN.md))
 
 ## What it does
 

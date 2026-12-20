@@ -22,9 +22,9 @@ TelaCap also has a "Tab audio" mode that recognizes speech from the meeting tab 
 | Captions appear but no translation | The meeting's own captions are off, or TelaCap has not been started. |
 | Names or terms are translated oddly | Add them to the glossary with the translation you want. |
 
-## Usage allowance
+## How usage is counted
 
-You can start for free and upgrade to a paid plan when the free usage runs out. Minutes are counted only for the time captions are actually appearing, or for the duration of audio recognized in tab audio mode. Plan details are on the pricing page: https://telacap.chuyi.ai/pricing
+Minutes are counted only for the time captions are actually appearing, or for the duration of audio recognized in tab audio mode. Current plan details are on the TelaCap website: https://telacap.chuyi.ai/
 
 ## Disclaimer
 
